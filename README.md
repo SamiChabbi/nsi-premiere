@@ -14,12 +14,15 @@ Supports de cours de NSI (Première) sous forme de notebooks Jupyter : cours, ex
 02_Algorithmique/
 ├── 01_Algorithmique_Cours.ipynb       spécification, terminaison (variant), correction (invariant), complexité, dichotomie
 └── 03_Algorithmique_Resolutions.ipynb résolutions des 7 exercices du chapitre : ÉNONCÉ / RÉSOLUTION / EXPLICATION PÉDAGOGIQUE
+03_Tuples_Dictionnaires/
+└── 03_Tuples_Dictionnaires_Resolutions.ipynb  résolutions des 10 exercices du chapitre 5 : ÉNONCÉ / RÉSOLUTION / EXPLICATION PÉDAGOGIQUE
 ```
 
 | Chapitre | Thème |
 |:---|:---|
 | 01 | Les matrices (tableaux de tableaux) : carré magique, morpion, images, sudoku, jeu de la vie |
 | 02 | Introduction à l'algorithmique : spécification, terminaison, correction, complexité, dichotomie |
+| 03 | Tuples et dictionnaires : affectation multiple, points et dates, stock, occurrences, table de données, doublons |
 
 ## Utilisation
 
