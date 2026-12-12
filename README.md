@@ -12,10 +12,12 @@ Supports de cours de NSI (Première) sous forme de notebooks Jupyter : cours, ex
 ├── 02_Matrices_Exercices.ipynb      16 exercices progressifs (⭐ à ⭐⭐⭐⭐) avec tests
 └── 03_Matrices_Resolutions.ipynb    résolutions : ÉNONCÉ / RÉSOLUTION / EXPLICATION PÉDAGOGIQUE
 02_Algorithmique/
+├── Documents_prof/                    diaporama du chapitre 4 (version lecture) et feuille d'exercices
 ├── 01_Algorithmique_Cours.ipynb       spécification, terminaison (variant), correction (invariant), complexité, dichotomie
 ├── 03_Algorithmique_Resolutions.ipynb résolutions des 7 exercices du chapitre : ÉNONCÉ / RÉSOLUTION / EXPLICATION PÉDAGOGIQUE
 └── 04_Dichotomie_Entrainement.ipynb   dichotomie : pseudo-code → Python, trace, variant, invariant, complexité + bonus
 03_Tuples_Dictionnaires/
+├── Documents_prof/                    feuille d'exercices du chapitre 5
 └── 03_Tuples_Dictionnaires_Resolutions.ipynb  résolutions des 10 exercices du chapitre 5 : ÉNONCÉ / RÉSOLUTION / EXPLICATION PÉDAGOGIQUE
 ```
 
